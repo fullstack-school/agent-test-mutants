@@ -20,6 +20,6 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
-      # Fails the job when the mutation score of test/ drops under thresholds.break.
+      # Fails the job when the score drops under thresholds.break in stryker.config.mjs.
       - run: npx stryker run
   # #endregion
