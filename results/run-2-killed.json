@@ -1,0 +1,37 @@
+{
+  "suite": "run-2-killed",
+  "tests": 49,
+  "failed": 0,
+  "lines": 100,
+  "branches": 98.8,
+  "mutants": 189,
+  "killed": 180,
+  "timeout": 6,
+  "survived": 2,
+  "noCoverage": 1,
+  "score": 98.4,
+  "seconds": 20.8,
+  "survivors": [
+    {
+      "status": "NoCoverage",
+      "mutator": "StringLiteral",
+      "at": "src/app.ts:94",
+      "line": "const path = new URL(req.url ?? '/', 'http://x').pathname;",
+      "replacement": "\"\""
+    },
+    {
+      "status": "Survived",
+      "mutator": "ArrayDeclaration",
+      "at": "src/app.ts:33",
+      "line": "const coupons = new Map((options.coupons ?? []).map((c) => [c.code, { ...c }]));",
+      "replacement": "[\"Stryker was here\"]"
+    },
+    {
+      "status": "Survived",
+      "mutator": "StringLiteral",
+      "at": "src/app.ts:39",
+      "line": "const header = req.headers.authorization ?? '';",
+      "replacement": "\"Stryker was here!\""
+    }
+  ]
+}

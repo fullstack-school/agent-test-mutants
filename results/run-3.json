@@ -1,0 +1,93 @@
+{
+  "suite": "run-3",
+  "tests": 52,
+  "failed": 0,
+  "lines": 99,
+  "branches": 95.4,
+  "mutants": 189,
+  "killed": 173,
+  "timeout": 5,
+  "survived": 7,
+  "noCoverage": 4,
+  "score": 94.2,
+  "seconds": 20.8,
+  "survivors": [
+    {
+      "status": "NoCoverage",
+      "mutator": "ArrowFunction",
+      "at": "src/app.ts:32",
+      "line": "const now = options.now ?? (() => new Date());",
+      "replacement": "() => undefined"
+    },
+    {
+      "status": "NoCoverage",
+      "mutator": "StringLiteral",
+      "at": "src/app.ts:94",
+      "line": "const path = new URL(req.url ?? '/', 'http://x').pathname;",
+      "replacement": "\"\""
+    },
+    {
+      "status": "NoCoverage",
+      "mutator": "ObjectLiteral",
+      "at": "src/app.ts:108",
+      "line": "send(500, { error: 'internal' });",
+      "replacement": "{}"
+    },
+    {
+      "status": "NoCoverage",
+      "mutator": "StringLiteral",
+      "at": "src/app.ts:108",
+      "line": "send(500, { error: 'internal' });",
+      "replacement": "\"\""
+    },
+    {
+      "status": "Survived",
+      "mutator": "ArithmeticOperator",
+      "at": "src/app.ts:5",
+      "line": "export const CANCEL_WINDOW_MS = 30 * 60 * 1000;",
+      "replacement": "30 * 60 / 1000"
+    },
+    {
+      "status": "Survived",
+      "mutator": "ArithmeticOperator",
+      "at": "src/app.ts:5",
+      "line": "export const CANCEL_WINDOW_MS = 30 * 60 * 1000;",
+      "replacement": "30 / 60"
+    },
+    {
+      "status": "Survived",
+      "mutator": "ArrayDeclaration",
+      "at": "src/app.ts:33",
+      "line": "const coupons = new Map((options.coupons ?? []).map((c) => [c.code, { ...c }]));",
+      "replacement": "[\"Stryker was here\"]"
+    },
+    {
+      "status": "Survived",
+      "mutator": "StringLiteral",
+      "at": "src/app.ts:39",
+      "line": "const header = req.headers.authorization ?? '';",
+      "replacement": "\"Stryker was here!\""
+    },
+    {
+      "status": "Survived",
+      "mutator": "Regex",
+      "at": "src/app.ts:95",
+      "line": "const match = path.match(/^\\/orders\\/([^/]+)(\\/cancel)?$/);",
+      "replacement": "/\\/orders\\/([^/]+)(\\/cancel)?$/"
+    },
+    {
+      "status": "Survived",
+      "mutator": "Regex",
+      "at": "src/app.ts:95",
+      "line": "const match = path.match(/^\\/orders\\/([^/]+)(\\/cancel)?$/);",
+      "replacement": "/^\\/orders\\/([^/])(\\/cancel)?$/"
+    },
+    {
+      "status": "Survived",
+      "mutator": "ConditionalExpression",
+      "at": "src/app.ts:107",
+      "line": "if (err instanceof OrderError) return send(err.status, { error: err.message });",
+      "replacement": "true"
+    }
+  ]
+}

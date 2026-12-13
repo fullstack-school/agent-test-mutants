@@ -1,0 +1,26 @@
+{
+  "name": "agent-test-mutants",
+  "private": true,
+  "type": "module",
+  "description": "Claude Code's tests for a small orders API, measured with Stryker mutation testing beside their coverage",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.7"
+  },
+  "scripts": {
+    "test": "node --test suites/*/*.test.ts bugs/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check",
+    "format": "biome check --write",
+    "check": "npm run typecheck && npm run lint && npm test",
+    "mutation": "stryker run",
+    "measure": "node scripts/measure.mjs suites/run-1 suites/run-2 suites/run-3 suites/run-1-killed suites/run-2-killed suites/run-3-killed"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "@stryker-mutator/core": "10.1.1",
+    "@stryker-mutator/tap-runner": "10.1.1",
+    "@types/node": "24.19.4",
+    "typescript": "7.0.2"
+  }
+}

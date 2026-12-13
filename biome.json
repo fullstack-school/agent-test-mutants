@@ -1,0 +1,20 @@
+{
+  "files": {
+    "includes": ["src/**", "suites/**", "bugs/**", "scripts/**", "stryker.config.mjs"]
+  },
+  "formatter": {
+    "indentStyle": "space",
+    "indentWidth": 2,
+    "lineWidth": 100
+  },
+  "javascript": {
+    "formatter": {
+      "quoteStyle": "single"
+    }
+  },
+  "linter": {
+    "rules": {
+      "preset": "recommended"
+    }
+  }
+}

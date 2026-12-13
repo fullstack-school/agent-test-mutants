@@ -1,0 +1,79 @@
+{
+  "suite": "run-2",
+  "tests": 45,
+  "failed": 0,
+  "lines": 99,
+  "branches": 95.3,
+  "mutants": 189,
+  "killed": 175,
+  "timeout": 5,
+  "survived": 5,
+  "noCoverage": 4,
+  "score": 95.2,
+  "seconds": 19.8,
+  "survivors": [
+    {
+      "status": "NoCoverage",
+      "mutator": "ArrowFunction",
+      "at": "src/app.ts:32",
+      "line": "const now = options.now ?? (() => new Date());",
+      "replacement": "() => undefined"
+    },
+    {
+      "status": "NoCoverage",
+      "mutator": "StringLiteral",
+      "at": "src/app.ts:94",
+      "line": "const path = new URL(req.url ?? '/', 'http://x').pathname;",
+      "replacement": "\"\""
+    },
+    {
+      "status": "NoCoverage",
+      "mutator": "ObjectLiteral",
+      "at": "src/app.ts:108",
+      "line": "send(500, { error: 'internal' });",
+      "replacement": "{}"
+    },
+    {
+      "status": "NoCoverage",
+      "mutator": "StringLiteral",
+      "at": "src/app.ts:108",
+      "line": "send(500, { error: 'internal' });",
+      "replacement": "\"\""
+    },
+    {
+      "status": "Survived",
+      "mutator": "ArrayDeclaration",
+      "at": "src/app.ts:33",
+      "line": "const coupons = new Map((options.coupons ?? []).map((c) => [c.code, { ...c }]));",
+      "replacement": "[\"Stryker was here\"]"
+    },
+    {
+      "status": "Survived",
+      "mutator": "StringLiteral",
+      "at": "src/app.ts:39",
+      "line": "const header = req.headers.authorization ?? '';",
+      "replacement": "\"Stryker was here!\""
+    },
+    {
+      "status": "Survived",
+      "mutator": "Regex",
+      "at": "src/app.ts:95",
+      "line": "const match = path.match(/^\\/orders\\/([^/]+)(\\/cancel)?$/);",
+      "replacement": "/\\/orders\\/([^/]+)(\\/cancel)?$/"
+    },
+    {
+      "status": "Survived",
+      "mutator": "Regex",
+      "at": "src/app.ts:95",
+      "line": "const match = path.match(/^\\/orders\\/([^/]+)(\\/cancel)?$/);",
+      "replacement": "/^\\/orders\\/([^/])(\\/cancel)?$/"
+    },
+    {
+      "status": "Survived",
+      "mutator": "ConditionalExpression",
+      "at": "src/app.ts:107",
+      "line": "if (err instanceof OrderError) return send(err.status, { error: err.message });",
+      "replacement": "true"
+    }
+  ]
+}

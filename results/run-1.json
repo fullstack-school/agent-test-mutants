@@ -1,0 +1,79 @@
+{
+  "suite": "run-1",
+  "tests": 58,
+  "failed": 0,
+  "lines": 100,
+  "branches": 96.6,
+  "mutants": 189,
+  "killed": 174,
+  "timeout": 6,
+  "survived": 7,
+  "noCoverage": 2,
+  "score": 95.2,
+  "seconds": 20,
+  "survivors": [
+    {
+      "status": "NoCoverage",
+      "mutator": "ArrowFunction",
+      "at": "src/app.ts:32",
+      "line": "const now = options.now ?? (() => new Date());",
+      "replacement": "() => undefined"
+    },
+    {
+      "status": "NoCoverage",
+      "mutator": "StringLiteral",
+      "at": "src/app.ts:94",
+      "line": "const path = new URL(req.url ?? '/', 'http://x').pathname;",
+      "replacement": "\"\""
+    },
+    {
+      "status": "Survived",
+      "mutator": "ArrayDeclaration",
+      "at": "src/app.ts:33",
+      "line": "const coupons = new Map((options.coupons ?? []).map((c) => [c.code, { ...c }]));",
+      "replacement": "[\"Stryker was here\"]"
+    },
+    {
+      "status": "Survived",
+      "mutator": "StringLiteral",
+      "at": "src/app.ts:39",
+      "line": "const header = req.headers.authorization ?? '';",
+      "replacement": "\"Stryker was here!\""
+    },
+    {
+      "status": "Survived",
+      "mutator": "Regex",
+      "at": "src/app.ts:95",
+      "line": "const match = path.match(/^\\/orders\\/([^/]+)(\\/cancel)?$/);",
+      "replacement": "/\\/orders\\/([^/]+)(\\/cancel)?$/"
+    },
+    {
+      "status": "Survived",
+      "mutator": "Regex",
+      "at": "src/app.ts:95",
+      "line": "const match = path.match(/^\\/orders\\/([^/]+)(\\/cancel)?$/);",
+      "replacement": "/^\\/orders\\/([^/]+)(\\/cancel)?/"
+    },
+    {
+      "status": "Survived",
+      "mutator": "Regex",
+      "at": "src/app.ts:95",
+      "line": "const match = path.match(/^\\/orders\\/([^/]+)(\\/cancel)?$/);",
+      "replacement": "/^\\/orders\\/([^/])(\\/cancel)?$/"
+    },
+    {
+      "status": "Survived",
+      "mutator": "ConditionalExpression",
+      "at": "src/app.ts:99",
+      "line": "if (req.method === 'GET' && match && !match[2]) {",
+      "replacement": "true"
+    },
+    {
+      "status": "Survived",
+      "mutator": "ConditionalExpression",
+      "at": "src/app.ts:102",
+      "line": "if (req.method === 'POST' && match?.[2]) {",
+      "replacement": "true"
+    }
+  ]
+}
