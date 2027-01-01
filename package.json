@@ -17,10 +17,10 @@
     "measure": "node scripts/measure.mjs suites/run-1 suites/run-2 suites/run-3 suites/run-1-killed suites/run-2-killed suites/run-3-killed"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
-    "@stryker-mutator/core": "10.1.1",
-    "@stryker-mutator/tap-runner": "10.1.1",
-    "@types/node": "24.19.4",
-    "typescript": "7.0.2"
+    "@biomejs/biome": "2.6.12",
+    "@stryker-mutator/core": "10.3.0",
+    "@stryker-mutator/tap-runner": "10.3.0",
+    "@types/node": "24.19.5",
+    "typescript": "7.1.2"
   }
 }
